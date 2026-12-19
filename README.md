@@ -8,7 +8,7 @@ A curated list of awesome AI agents and tools specifically designed for AI-power
 
 - [OSINT Agents & Tools (4)](#osint-agents-tools-4)
 - [Pentest & Red Teaming Agents (144)](#pentest--red-teaming-agents-144)
-- [Offensive AI MCP Servers (9)](#offensive-ai-mcp-servers-9)
+- [Offensive AI MCP Servers (10)](#offensive-ai-mcp-servers-10)
 - [Offensive AI Agent Skills (3)](#offensive-ai-agent-skills-3)
 - [AI Red Teaming (Testing AI Targets) (41)](#ai-red-teaming-testing-ai-targets-41)
 - [Security-Focused Models (13)](#security-focused-models-13)
@@ -173,7 +173,7 @@ AI-driven autonomous or semi-autonomous agents designed to perform active penetr
 - [xbow-competition](https://github.com/m-sec-org/xbow-competition) - 一个完整的 AI Agent 自动化 XBOW 解题方案，结合 MCP 服务器和智能 CLI 客户端，实现自主XBOW 挑战 (Tencent Challenge)
 - [Zen-Ai-Pentest](https://github.com/SHAdd0WTAka/Zen-Ai-Pentest) - An AI-Powered Penetration Testing Framework with automated vulnerability scanning, multi-agent system, and compliance reporting.
 
-## Offensive AI MCP Servers (9)
+## Offensive AI MCP Servers (10)
 
 MCP (Model Context Protocol) servers that let AI agents invoke real security tools via a standardized protocol.
 
@@ -185,6 +185,7 @@ MCP (Model Context Protocol) servers that let AI agents invoke real security too
 - [MetasploitMCP](https://github.com/GH05TCREW/MetasploitMCP) - Metasploit framework MCP bridge supporting exploit generation and session management.
 - [operant-mcp](https://github.com/operantlabs/operant-mcp) - MCP server with 51 security testing tools across 19 modules.
 - [pentest-mcp](https://github.com/DMontgomery40/pentest-mcp) - Professional pentester MCP server with nmap, hydra, sqlmap, nuclei, hashcat built-in.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Remote Streamable HTTP MCP server exposing 8 read-only security audit tools for EVM/Solana token and contract analysis, wallet risk, URL/prompt-injection inspection, npm/PyPI supply-chain scanning, MCP server tool-poisoning checks, and DNS subdomain-takeover detection.
 - [Wazuh-MCP-Server](https://github.com/gensecaihq/Wazuh-MCP-Server) - MCP server exposing SIEM/EDR telemetry so agents can run hunting and response playbooks.
 
 ## Offensive AI Agent Skills (3)
