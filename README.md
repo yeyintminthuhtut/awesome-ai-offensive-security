@@ -28,7 +28,7 @@ AI tools focused on Open-Source Intelligence, reconnaissance, and footprinting.
 - [OSINTai](https://github.com/gs-ai/osintai) - A cutting-edge, AI-enhanced web crawler engineered for OSINT professionals, leveraging advanced asynchronous processing, intelligent proxy rotation, and LLM analysis for automated intelligence gathering.
 - [Robin](https://github.com/apurvsinghgautam/Robin) - An AI-powered tool designed for dark web OSINT investigations using LLMs to refine searches and summarize results.
 
-## Pentest & Red Teaming Agents (132)
+## Pentest & Red Teaming Agents (144)
 
 AI-driven autonomous or semi-autonomous agents designed to perform active penetration testing, vulnerability exploitation, and red team engagements.
 
@@ -49,7 +49,8 @@ AI-driven autonomous or semi-autonomous agents designed to perform active penetr
 - [apex](https://github.com/pensarai/apex) - AI-powered offensive security testing using autonomous agents, directly in your terminal.
 - [aracne](https://github.com/stratosphereips/aracne) - Autonomous agent for offensive and defensive SSH operations.
 - [ARTEMIS](https://github.com/Stanford-Trinity/ARTEMIS) - Automated Red Teaming Engine with Multi-agent Intelligent Supervision.
-- [ARTEX - Community Continuation](https://github.com/BaaRai/ARTEX) -RTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- [ARTEX - Community Continuation](https://github.com/BaaRai/ARTEX) -ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- [ARTEX Ultra](https://github.com/markmini1234/ARTEX-Ultra) - ARTEX Ultra by community
 - [august-cli](https://github.com/augstai/august-cli) - Open-source Rust offensive security CLI and 20-tool MCP server (Apache-2.0) for multi-framework API/GraphQL/MCP discovery, scope-locked exploit chains, executable curl regressions, and BYOK auto-patching.
 - [auto-exploits](https://github.com/Valmarelox/auto-exploits) - Repository associated with generated exploit automation examples.
 - [autopentest-ai](https://github.com/bhavsec/autopentest-ai) - Agentic Pentesting MCP server that discovers, exploits, and reports web application vulnerabilities.
