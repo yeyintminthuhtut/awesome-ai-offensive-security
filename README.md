@@ -155,6 +155,7 @@ AI-driven autonomous or semi-autonomous agents designed to perform active penetr
 - [ToolSafe](https://github.com/MurrayTom/ToolSafe) - Official Implementation of "ToolSafe: Enhancing Tool Invocation Safety of LLM-based Agents via Proactive Step-level Guardrail and Feedback"
 - [Travis234 OffSec](https://github.com/htooayelwinict/travis234/tree/offsec-agent) - A provider-neutral tactical security agent for authorized CTF/lab work, security research, DFIR, incident response, and malware analysis.
 - [TTPRunner](https://github.com/Antonlovesdnb/TTPRunner) - Autonomous execution agent for purple team operations. Processes threat reports to build and run attack plans based on Tactics, Techniques, and Procedures.
+- [Violin](https://github.com/Strategic-Automation/violin) - Supervised pentesting profile for Hermes Agent that checks scope, engagement phase and task state before each target command and requires findings to cite signed execution receipts.
 - [vlnr](https://github.com/nandrzej/vlnr) - AI security agent for Python supply-chain review.
 - [vulhunt](https://github.com/vulhunt-re/vulhunt) - Vulnerability detection framework by Binarly's REsearch team
 - [VulnBot](https://github.com/KHenryAegis/VulnBot) - Multi-agent collaborative framework for autonomous pentesting.
