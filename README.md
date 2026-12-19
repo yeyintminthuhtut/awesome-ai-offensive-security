@@ -7,7 +7,7 @@ A curated list of awesome AI agents and tools specifically designed for AI-power
 ## Contents
 
 - [OSINT Agents & Tools (4)](#osint-agents-tools-4)
-- [Pentest & Red Teaming Agents (144)](#pentest-&-red-teaming-agents-144)
+- [Pentest & Red Teaming Agents (144)](#pentest--red-teaming-agents-144)
 - [Offensive AI MCP Servers (9)](#offensive-ai-mcp-servers-9)
 - [Offensive AI Agent Skills (3)](#offensive-ai-agent-skills-3)
 - [AI Red Teaming (Testing AI Targets) (41)](#ai-red-teaming-testing-ai-targets-41)
