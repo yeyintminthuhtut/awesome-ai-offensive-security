@@ -147,6 +147,7 @@ AI-driven autonomous or semi-autonomous agents designed to perform active penetr
 - [Repeater Strike](https://github.com/hackvertor/repeat-strike) - AI-powered Burp extension for expanding manual Repeater findings such as IDORs across proxy history.
 - [RepoAudit](https://github.com/PurCL/RepoAudit) - Autonomous LLM agent for repo-level code auditing with memory and on-demand codebase exploration.
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) - AI-powered skill router for reverse engineering and authorized penetration testing workflows.
+- [Sapper-v2](https://github.com/N1nEmAn/sapper-v2) - Autonomous Pentest Legion. Champion of the 3rd Tencent Cloud Intelligent Attack-Defense Challenge online qualifier
 - [seclab-taskflow-agent](https://github.com/GitHubSecurityLab/seclab-taskflow-agent) - GitHub Security Lab YAML-driven multi-agent framework.
 - [Shannon](https://github.com/KeygraphHQ/shannon) - Autonomous AI pentesting tool functioning as a virtual hacker to identify and exploit vulnerabilities, evaluated against benchmarks like XBOW.
 - [SickHackShark](https://github.com/SickHackPark/SickHackShark) - 腾讯云黑客松 - 智能渗透挑战赛 #10 (Tencent Challenge)
