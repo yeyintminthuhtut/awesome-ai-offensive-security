@@ -8,7 +8,7 @@ A curated list of awesome AI agents and tools specifically designed for AI-power
 
 - [OSINT Agents & Tools (4)](#osint-agents-tools-4)
 - [Pentest & Red Teaming Agents (144)](#pentest--red-teaming-agents-144)
-- [Offensive AI MCP Servers (9)](#offensive-ai-mcp-servers-9)
+- [Offensive AI MCP Servers (10)](#offensive-ai-mcp-servers-10)
 - [Offensive AI Agent Skills (3)](#offensive-ai-agent-skills-3)
 - [AI Red Teaming (Testing AI Targets) (41)](#ai-red-teaming-testing-ai-targets-41)
 - [Security-Focused Models (13)](#security-focused-models-13)
@@ -173,10 +173,11 @@ AI-driven autonomous or semi-autonomous agents designed to perform active penetr
 - [xbow-competition](https://github.com/m-sec-org/xbow-competition) - 一个完整的 AI Agent 自动化 XBOW 解题方案，结合 MCP 服务器和智能 CLI 客户端，实现自主XBOW 挑战 (Tencent Challenge)
 - [Zen-Ai-Pentest](https://github.com/SHAdd0WTAka/Zen-Ai-Pentest) - An AI-Powered Penetration Testing Framework with automated vulnerability scanning, multi-agent system, and compliance reporting.
 
-## Offensive AI MCP Servers (9)
+## Offensive AI MCP Servers (10)
 
 MCP (Model Context Protocol) servers that let AI agents invoke real security tools via a standardized protocol.
 
+- [Agent Inspecto](https://github.com/dankezo/agent-inspecto) - MCP server and browser-extension bridge giving agents DevTools-grade access (network capture and interception, console, storage, request replay) inside the owner's real signed-in Chrome, Edge, or Firefox tab for authorized security testing.
 - [BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI) - BloodHound AI integration translating Cypher queries to natural language for AD attack paths.
 - [MCP-Kali-Server](https://github.com/Wh0am123/MCP-Kali-Server) - Kali official lightweight API bridge integrating nmap, hydra, sqlmap, metasploit, wpscan, etc.
 - [mcp-security-hub](https://github.com/FuzzingLabs/mcp-security-hub) - 38 containerized MCP servers covering 300+ security tools.
