@@ -239,6 +239,7 @@ Tools specifically designed to test the security of AI systems, LLMs, and autono
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - NVIDIA's security scanner for AI agent skills, detecting prompt injection, data exfiltration, malicious code, excessive agency, and supply-chain risks before installation.
 - [spikee](https://github.com/ReversecLabs/spikee) - Simple prompt injection kit for evaluation and exploitation.
 - [system-prompt-benchmark](https://github.com/KazKozDev/system-prompt-benchmark) - Test your LLM system prompts against 287 real-world attack vectors, including prompt injection, jailbreaks, and data leaks.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Static security scanner for MCP servers that detects prompt injection, tool poisoning, secret exfiltration risks, and overly broad permissions in CI.
 - [vigil-llm](https://github.com/deadbits/vigil-llm) - Detects prompt injections, jailbreaks, and other potentially risky large language model inputs.
 - [whistleblower](https://github.com/Repello-AI/whistleblower) - Offensive security tool for testing against system prompt leakage and capability discovery of an AI application exposed through API.
 
