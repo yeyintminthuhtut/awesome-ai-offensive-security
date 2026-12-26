@@ -57,6 +57,7 @@ AI-driven autonomous or semi-autonomous agents designed to perform active penetr
 - [AutoPentest-DRL](https://github.com/crond-jaist/AutoPentest-DRL) - Automates penetration testing using deep reinforcement learning.
 - [AutoPentestX](https://github.com/Gowtham-Darkseid/AutoPentestX) - An automated penetration testing toolkit.
 - [awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) - A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.
+- [Barrion](https://barrion.io/ai-pentesting) - Commercial agentic pentesting for web apps and APIs, run on demand or continuously on a schedule.
 - [Beelzebub](https://github.com/mariocandela/beelzebub) - Offensive AI security toolkit and honeypot framework for malicious AI-agent behavior.
 - [BoxPwnr](https://github.com/0ca/BoxPwnr) - A modular framework for benchmarking LLMs and agentic strategies on security challenges across HackTheBox, TryHackMe, PortSwigger Labs, Cybench, picoCTF and more.
 - [BreachWeave](https://github.com/m-sec-org/BreachWeave) - Manager/Observer/Solver multi-role architecture pentest agent.
