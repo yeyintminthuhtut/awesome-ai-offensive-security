@@ -183,6 +183,7 @@ MCP (Model Context Protocol) servers that let AI agents invoke real security too
 - [mcp-server](https://github.com/portswigger/mcp-server) - PortSwigger's official Burp Suite extension bridging Burp with MCP clients.
 - [mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) - Shodan API + CVEDB query MCP server.
 - [MetasploitMCP](https://github.com/GH05TCREW/MetasploitMCP) - Metasploit framework MCP bridge supporting exploit generation and session management.
+- [OpenAPI Security MCP](https://github.com/R7lab/openapi-security-mcp) - Zero-dependency MCP server for auditing OpenAPI specs against the OWASP API Top 10, HTTP security headers, SARIF export, and latency profiling.
 - [operant-mcp](https://github.com/operantlabs/operant-mcp) - MCP server with 51 security testing tools across 19 modules.
 - [pentest-mcp](https://github.com/DMontgomery40/pentest-mcp) - Professional pentester MCP server with nmap, hydra, sqlmap, nuclei, hashcat built-in.
 - [Wazuh-MCP-Server](https://github.com/gensecaihq/Wazuh-MCP-Server) - MCP server exposing SIEM/EDR telemetry so agents can run hunting and response playbooks.
