@@ -6,7 +6,7 @@ A curated list of awesome AI agents and tools specifically designed for AI-power
 
 ## Contents
 
-- [OSINT Agents & Tools (4)](#osint-agents-tools-4)
+- [OSINT Agents & Tools (5)](#osint-agents--tools-5)
 - [Pentest & Red Teaming Agents (144)](#pentest--red-teaming-agents-144)
 - [Offensive AI MCP Servers (9)](#offensive-ai-mcp-servers-9)
 - [Offensive AI Agent Skills (3)](#offensive-ai-agent-skills-3)
@@ -19,11 +19,12 @@ A curated list of awesome AI agents and tools specifically designed for AI-power
 - [Agent Capability Benchmarks (6)](#agent-capability-benchmarks-6)
 - [Contributing](#contributing)
 
-## OSINT Agents & Tools (4)
+## OSINT Agents & Tools (5)
 
 AI tools focused on Open-Source Intelligence, reconnaissance, and footprinting.
 
 - [DarkBERT](https://huggingface.co/s2w-ai/DarkBERT) - DarkBERT: A Language Model for the Dark Side of the Internet.
+- [netapi-mcp](https://github.com/coderockers/netapi-mcp) - MCP server for passive domain reconnaissance: search in newly registered domains, figures on registered domains by TLD, registrar and DNS provider, and a check against lists of compromised domains and IPs.
 - [OSINT-GPT](https://github.com/oryon-osint/OSINT360-GPT) - AI-powered OSINT tool for automated reconnaissance and analysis from public sources.
 - [OSINTai](https://github.com/gs-ai/osintai) - A cutting-edge, AI-enhanced web crawler engineered for OSINT professionals, leveraging advanced asynchronous processing, intelligent proxy rotation, and LLM analysis for automated intelligence gathering.
 - [Robin](https://github.com/apurvsinghgautam/Robin) - An AI-powered tool designed for dark web OSINT investigations using LLMs to refine searches and summarize results.
