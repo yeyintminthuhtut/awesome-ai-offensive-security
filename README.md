@@ -221,6 +221,7 @@ Tools specifically designed to test the security of AI systems, LLMs, and autono
 - [gptfuzz](https://github.com/sherdencooper/GPTFuzz) - Framework for red teaming large language models with auto-generated jailbreak prompts.
 - [HouYi](https://github.com/LLMSecurity/HouYi) - Automated prompt injection framework for LLM-integrated applications.
 - [jailbreakbench](https://github.com/JailbreakBench/jailbreakbench) - Open robustness benchmark for jailbreaking language models.
+- [JEV Perspective & Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Zero-key drop-in replacement for Google Perspective API with OWASP LLM and EU AI Act adversarial red-teaming eval bench, MCP tool-poisoning schema lock, JSON-RPC firewall, and video safety gates.
 - [llamator](https://github.com/LLAMATOR-Core/llamator) - Framework for testing vulnerabilities of large language models.
 - [llm-attacks](https://github.com/llm-attacks/llm-attacks) - Universal and transferable attacks on aligned language models.
 - [llm-security by dropbox](https://github.com/dropbox/llm-security) - Dropbox LLM security research code and results.
