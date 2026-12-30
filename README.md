@@ -10,7 +10,7 @@ A curated list of awesome AI agents and tools specifically designed for AI-power
 - [Pentest & Red Teaming Agents (144)](#pentest--red-teaming-agents-144)
 - [Offensive AI MCP Servers (9)](#offensive-ai-mcp-servers-9)
 - [Offensive AI Agent Skills (3)](#offensive-ai-agent-skills-3)
-- [AI Red Teaming (Testing AI Targets) (41)](#ai-red-teaming-testing-ai-targets-41)
+- [AI Red Teaming (Testing AI Targets) (42)](#ai-red-teaming-testing-ai-targets-42)
 - [Security-Focused Models (13)](#security-focused-models-13)
 - [Adversarial Machine Learning (13)](#adversarial-machine-learning-13)
 - [AI Cyber Challenge (AIxCC) Systems (3)](#ai-cyber-challenge-aixcc-systems-3)
@@ -195,7 +195,7 @@ Agent Skills that package pentest methodology, tool-chains, and payloads into st
 - [awesome-skills-security](https://github.com/Eyadkelleh/awesome-skills-security) - 7 skill categories based on SecLists (Fuzzing/Wordlists/Payloads/Webshell etc.).
 - [ctf-skills](https://github.com/ljagiello/ctf-skills) - CTF full-domain skill package covering Web/Pwn/Crypto/Reverse/Forensics/OSINT etc.
 
-## AI Red Teaming (Testing AI Targets) (41)
+## AI Red Teaming (Testing AI Targets) (42)
 
 Tools specifically designed to test the security of AI systems, LLMs, and autonomous agents (e.g., finding prompt injections, jailbreaks, data leaks).
 
@@ -236,6 +236,7 @@ Tools specifically designed to test the security of AI systems, LLMs, and autono
 - [PyMLOKit](https://github.com/ThanniKudam/PyMLOKit) - Toolkit to attack MLOps platforms via REST APIs, supporting modules for reconnaissance, training data theft, model theft, model poisoning, and notebook attacks.
 - [PyRIT (Python Risk Identification Tool)](https://github.com/Azure/PyRIT) - An open-source automation framework from Microsoft's AI Red Team for programmatic multi-turn orchestration and custom attack scenarios against AI systems.
 - [rogue](https://github.com/qualifire-dev/rogue) - Tool to stress-test your AI agents before attackers do by finding prompt injection, sensitive data exposure, and excessive agency.
+- [Rook](https://github.com/LambdaTest/rook) - Proprietary CLI that generates adversarial scenarios from an AI agent's code, runs them against the live agent, and statically scans agent settings, MCP definitions, hooks, and skills.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - NVIDIA's security scanner for AI agent skills, detecting prompt injection, data exfiltration, malicious code, excessive agency, and supply-chain risks before installation.
 - [spikee](https://github.com/ReversecLabs/spikee) - Simple prompt injection kit for evaluation and exploitation.
 - [system-prompt-benchmark](https://github.com/KazKozDev/system-prompt-benchmark) - Test your LLM system prompts against 287 real-world attack vectors, including prompt injection, jailbreaks, and data leaks.
